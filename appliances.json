@@ -1,0 +1,34 @@
+[
+    {
+        "id": "69cab06591262",
+        "name": "Laptop",
+        "watts": 65,
+        "hours": 4,
+        "quantity": 1,
+        "is_inductive": false
+    },
+    {
+        "id": "69cab06591265",
+        "name": "LED Lights",
+        "watts": 6,
+        "hours": 4,
+        "quantity": 2,
+        "is_inductive": false
+    },
+    {
+        "id": "69cab06591266",
+        "name": "LED Lights",
+        "watts": 3,
+        "hours": 8,
+        "quantity": 1,
+        "is_inductive": false
+    },
+    {
+        "id": "69cab06591267",
+        "name": "Stand Fans",
+        "watts": 25,
+        "hours": 4,
+        "quantity": 1,
+        "is_inductive": true
+    }
+]

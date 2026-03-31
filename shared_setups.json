@@ -1,0 +1,202 @@
+{
+    "items": {
+        "by94NSThoQ": {
+            "created_at": 1774890441,
+            "exp": 1777482441,
+            "payload": {
+                "schema_version": 1,
+                "created_at": "2026-03-30T19:07:21+02:00",
+                "settings": {
+                    "system_loss": 0.3,
+                    "days_of_autonomy": 1,
+                    "battery_type": "Lead Acid",
+                    "battery_voltage": 12,
+                    "sun_hours": 4.5,
+                    "panel_cost": 15,
+                    "battery_cost": 10000,
+                    "controller_type": "PWM",
+                    "panel_wattage": 200,
+                    "battery_capacity": 100,
+                    "electricity_rate": 12,
+                    "battery_unit_voltage": 12,
+                    "panel_price_mode": "estimated",
+                    "panel_unit_price": 15,
+                    "battery_price_mode": "estimated",
+                    "battery_unit_price": 10000,
+                    "inverter_price_mode": "estimated",
+                    "inverter_unit_price": 6,
+                    "inverter_power_w": 300,
+                    "mppt_max_current": 25,
+                    "controller_price_mode": "estimated",
+                    "controller_unit_price": 0
+                },
+                "appliances": [
+                    {
+                        "id": "69ca81d5a50cf",
+                        "name": "Laptop",
+                        "watts": 65,
+                        "hours": 4,
+                        "quantity": 1,
+                        "is_inductive": false
+                    },
+                    {
+                        "id": "69ca81d5a5509",
+                        "name": "LED Lights",
+                        "watts": 6,
+                        "hours": 4,
+                        "quantity": 12,
+                        "is_inductive": false
+                    },
+                    {
+                        "id": "69ca81d5a550c",
+                        "name": "LED Lights",
+                        "watts": 3,
+                        "hours": 8,
+                        "quantity": 1,
+                        "is_inductive": false
+                    },
+                    {
+                        "id": "69ca81d5a550d",
+                        "name": "Stand Fans",
+                        "watts": 25,
+                        "hours": 4,
+                        "quantity": 1,
+                        "is_inductive": true
+                    }
+                ]
+            }
+        },
+        "vAoorhArQP": {
+            "created_at": 1774890458,
+            "exp": 1777482458,
+            "payload": {
+                "schema_version": 1,
+                "created_at": "2026-03-30T19:07:38+02:00",
+                "settings": {
+                    "system_loss": 0.3,
+                    "days_of_autonomy": 1,
+                    "battery_type": "Lead Acid",
+                    "battery_voltage": 12,
+                    "sun_hours": 4.5,
+                    "panel_cost": 15,
+                    "battery_cost": 10000,
+                    "controller_type": "PWM",
+                    "panel_wattage": 200,
+                    "battery_capacity": 100,
+                    "electricity_rate": 12,
+                    "battery_unit_voltage": 12,
+                    "panel_price_mode": "estimated",
+                    "panel_unit_price": 15,
+                    "battery_price_mode": "estimated",
+                    "battery_unit_price": 10000,
+                    "inverter_price_mode": "estimated",
+                    "inverter_unit_price": 6,
+                    "inverter_power_w": 300,
+                    "mppt_max_current": 25,
+                    "controller_price_mode": "estimated",
+                    "controller_unit_price": 0
+                },
+                "appliances": [
+                    {
+                        "id": "69ca81d5a50cf",
+                        "name": "Laptop",
+                        "watts": 65,
+                        "hours": 4,
+                        "quantity": 2,
+                        "is_inductive": false
+                    },
+                    {
+                        "id": "69ca81d5a5509",
+                        "name": "LED Lights",
+                        "watts": 6,
+                        "hours": 4,
+                        "quantity": 12,
+                        "is_inductive": false
+                    },
+                    {
+                        "id": "69ca81d5a550c",
+                        "name": "LED Lights",
+                        "watts": 3,
+                        "hours": 8,
+                        "quantity": 1,
+                        "is_inductive": false
+                    },
+                    {
+                        "id": "69ca81d5a550d",
+                        "name": "Stand Fans",
+                        "watts": 25,
+                        "hours": 4,
+                        "quantity": 1,
+                        "is_inductive": true
+                    }
+                ]
+            }
+        },
+        "YFb4EQS9PZ": {
+            "created_at": 1774890935,
+            "exp": 1777482935,
+            "payload": {
+                "schema_version": 1,
+                "created_at": "2026-03-30T19:15:35+02:00",
+                "settings": {
+                    "system_loss": 0.3,
+                    "days_of_autonomy": 1,
+                    "battery_type": "Lead Acid",
+                    "battery_voltage": 12,
+                    "sun_hours": 4.5,
+                    "panel_cost": 15,
+                    "battery_cost": 10000,
+                    "controller_type": "PWM",
+                    "panel_wattage": 200,
+                    "battery_capacity": 100,
+                    "electricity_rate": 12,
+                    "battery_unit_voltage": 12,
+                    "panel_price_mode": "estimated",
+                    "panel_unit_price": 15,
+                    "battery_price_mode": "estimated",
+                    "battery_unit_price": 10000,
+                    "inverter_price_mode": "estimated",
+                    "inverter_unit_price": 6,
+                    "inverter_power_w": 300,
+                    "mppt_max_current": 25,
+                    "controller_price_mode": "estimated",
+                    "controller_unit_price": 0
+                },
+                "appliances": [
+                    {
+                        "id": "69ca81d5a50cf",
+                        "name": "Laptop",
+                        "watts": 65,
+                        "hours": 4,
+                        "quantity": 2,
+                        "is_inductive": false
+                    },
+                    {
+                        "id": "69ca81d5a5509",
+                        "name": "LED Lights",
+                        "watts": 6,
+                        "hours": 4,
+                        "quantity": 12,
+                        "is_inductive": false
+                    },
+                    {
+                        "id": "69ca81d5a550c",
+                        "name": "LED Lights",
+                        "watts": 3,
+                        "hours": 8,
+                        "quantity": 1,
+                        "is_inductive": false
+                    },
+                    {
+                        "id": "69ca81d5a550d",
+                        "name": "Stand Fans",
+                        "watts": 25,
+                        "hours": 4,
+                        "quantity": 1,
+                        "is_inductive": true
+                    }
+                ]
+            }
+        }
+    }
+}
